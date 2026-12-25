@@ -1,0 +1,13 @@
+{
+    "description": "Clear pairs of equal numbers or two numbers that add up to ten. Look across gaps and around the end of a row to find the next pair.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "numbers-third.webp"
+    },
+    "name": "Numbers",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2022",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/numbers/"
+}

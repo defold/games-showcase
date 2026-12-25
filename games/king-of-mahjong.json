@@ -1,0 +1,13 @@
+{
+    "description": "Connect matching gems with a path that turns at most twice. Longer routes earn more stars, so a nearby match may be worth saving for later.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "king-of-mahjong-third.webp"
+    },
+    "name": "King of Mahjong",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2023",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/king-of-mahjong/"
+}

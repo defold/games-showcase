@@ -1,0 +1,13 @@
+{
+    "description": "Place shapes on a 10×10 board. Connect three or more blocks of the same color along their edges to clear them, or clear several colors in one move for a combo.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "1010-color-match-third.webp"
+    },
+    "name": "1010 Color Match",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2023",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/1010-color-match/"
+}
