@@ -1,0 +1,13 @@
+{
+    "description": "Run a seaside café by combining waffles, ice cream and other treats. Serve customers to make room on the board and unlock new recipes.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "merge-summer-third.webp"
+    },
+    "name": "Merge Summer",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2024",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/merge-summer/"
+}

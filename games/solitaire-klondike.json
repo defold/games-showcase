@@ -1,0 +1,13 @@
+{
+    "description": "Build four suits from ace to king in Klondike solitaire. Arrange cards in descending order, alternate red and black, and uncover the cards beneath them.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "solitaire-klondike-third.webp"
+    },
+    "name": "Classic Solitaire Klondike",
+    "platforms": "iOS, Android, Poki",
+    "publisher": "",
+    "releasedate": "2017",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/solitaire-klondike/"
+}

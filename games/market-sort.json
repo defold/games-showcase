@@ -1,0 +1,13 @@
+{
+    "description": "Sort the groceries into boxes, one kind per box. Decide when to use the last empty box to reach the items hiding behind the front row.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "market-sort-third.webp"
+    },
+    "name": "Market Sort",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2023",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/market-sort/"
+}

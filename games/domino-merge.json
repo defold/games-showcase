@@ -1,0 +1,13 @@
+{
+    "description": "Rotate pairs of dice and place them on a 5×5 board. Three matching dice merge into a higher number and can set off a chain reaction.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "domino-merge-third.webp"
+    },
+    "name": "Domino Merge!",
+    "platforms": "Android, Poki",
+    "publisher": "",
+    "releasedate": "2024",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/domino-merge/"
+}

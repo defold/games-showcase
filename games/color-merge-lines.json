@@ -1,0 +1,13 @@
+{
+    "description": "Move numbered dots through empty spaces to connect three or more of the same value. The next number appears where your move ends.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "color-merge-lines-third.webp"
+    },
+    "name": "Color Merge Lines",
+    "platforms": "Poki",
+    "publisher": "",
+    "releasedate": "2025",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/games/color-merge-lines/"
+}

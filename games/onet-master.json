@@ -1,0 +1,13 @@
+{
+    "description": "Clear a board of fruit, sweets and gems by matching pairs. The path between two tiles can turn only twice, and the remaining tiles can shift after a match.",
+    "developer": "Potato Jam",
+    "images": {
+        "third": "onet-master-third.webp"
+    },
+    "name": "Onet Master",
+    "platforms": "Poki",
+    "publisher": "",
+    "releasedate": "2020",
+    "showcase": "more-games",
+    "url": "https://potatojam.com/onet-master.html"
+}
